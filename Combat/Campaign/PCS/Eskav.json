@@ -22,7 +22,10 @@
     "Light Weaponry": "+3",
     "Stealth": "+3"
   },
-  "cognitive_skills": {},
+  "cognitive_skills": {
+    "Transformation": "+2",
+    "Transportation" : "+3"
+  },
   "spiritual_skills": {
     "Perception": "+4",
     "Survival": "+3"
@@ -55,6 +58,14 @@
     "Primer Ideal": {
       "Action Cost": "Special",
       "Description": "Adquiere los talentos: Respirar Stormlight, Enhance, Regenerar. Completa el objetivo «Habla el Primer Ideal» para desbloquear más habilidades."
+    },
+    "Transformation (2.5 ft.)": {
+      "Action Cost": "2",
+      "Description": "Para realizar una Transmutación de Esencia (Soulcasting), toca un objeto no vivo o una superficie que esté a tu alcance con una mano libre y realiza una prueba de Transformación. El tamaño del objetivo está limitado por tu rango de Transformación. Inicialmente, no puedes transmutar materiales vivos, objetos Investidos ni objetos que hayan sido infundidos con Stormlight."
+    },
+    "Transportation": {
+      "Action Cost": "1",
+      "Description": "Gasta 1 o más puntos de Investidura para observar el Reino Cognitivo correspondiente a tu ubicación."
     }
   },
   "Actions": {

@@ -18,9 +18,12 @@
   "recovery die": "1d8",
   "physical_skills": {
     "Light Weaponry": "+6",
-    "Stealth": "+6"
+    "Stealth": "+6",
+    "Tension": "+2"
   },
-  "cognitive_skills": {},
+  "cognitive_skills": {
+    "Cohesion": "+4"
+  },
   "spiritual_skills": {
     "Insight": "+2",
     "Persuasion": "+5"
@@ -57,6 +60,14 @@
     "First Ideal": {
       "Action Cost": "Special",
       "Description": "Acquire the talents: Breathe Stormlight, Enhance, Regenerate. Complete the objective «Speak the First Ideal» to unlock more abilities."
+    },
+    "Cohesion (2.5 ft.)": {
+      "Action Cost": "1",
+      "Description": "Infuse 1 or more Investiture into an unattended stone object or surface within reach by touching it with a free hand. The infusion costs 1 Investiture per round, making the stone soft and moldable like clay. You can immediately shape it roughly when activating the surge, but elaborate molding takes additional time."
+    },
+    "Tension (2.5 ft.)": {
+      "Action Cost": "1",
+      "Description": "Infuse 1 or more Investiture into a soft object within reach by touching it with a free hand. The infusion costs 1 Investiture per round, making the object completely rigid. Its size is limited by your Tension rank. You can roughly shape the material when activating the surge, but elaborate molding takes additional time."
     }
   },
   "Actions": {

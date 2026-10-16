@@ -395,12 +395,18 @@ class CombatView(QWidget):
         conditions_label.setStyleSheet("font-size: 14px; color: #dbe5f0;")
         top_layout.addWidget(conditions_label)
 
-        skills = []
-        for skill_group in character.skills.values():
-            skills.extend(f"{name} {value}" for name, value in skill_group.items())
-        top_layout.addWidget(
-            self._make_detail_label(f"Skills: {', '.join(skills) if skills else 'None'}")
-        )
+        top_layout.addWidget(self._make_subtitle_label("Skills"))
+        for category in ("physical", "cognitive", "spiritual"):
+            skill_group = character.skills.get(category, {})
+            skills = ", ".join(
+                f"{name} {value}" for name, value in skill_group.items()
+            )
+            category_label = category.title()
+            top_layout.addWidget(
+                self._make_detail_label(
+                    f"{category_label}: {skills if skills else 'None'}"
+                )
+            )
 
         bottom_layout.addWidget(self._make_subtitle_label("Talents" if character.character_type == CharacterType.PC else "Features"))
         if character.talents:

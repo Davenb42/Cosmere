@@ -26,7 +26,9 @@
   },
   "spiritual_skills": {
     "Leadership": "+2",
-    "Persuasion": "+2"
+    "Persuasion": "+2",
+    "Illumination": "+2",
+    "Progression": "+3"
   },
   "Talents": {
     "Erudición": {
@@ -60,6 +62,14 @@
     "Visión de futuro": {
       "Action Cost": "Special",
       "Description": "Pídele al GM que te dé una visión del futuro. Si la visión requiere interpretación, pon a prueba tu habilidad de Deducción; si hay una complicación, la visión podría no ser fiable."
+    },
+    "Illumination (2.5 ft.)": {
+      "Action Cost": "1",
+      "Description": "Gasta 1 o más puntos de Investidura para crear una ilusión mediante Tejido de Luz (Lightweaving) en un espacio dentro del alcance de tu vínculo con el spren (30 ft.)."
+    },
+    "Progression (1d4+3)": {
+      "Action Cost": "2",
+      "Description": "Toca con una mano libre a un ser vivo que no seas tú para utilizar la Progresión."
     }
   },
   "Actions": {
