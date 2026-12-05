@@ -1,13 +1,13 @@
 {
   "name": "Eskav",
-  "health": 18,
-  "focus": 3,
+  "health": 23,
+  "focus": 4,
   "investiture": 4,
   "strength": 3,
   "speed": 2,
   "physical defense": 16,
   "intelligence": 2,
-  "willpower": 1,
+  "willpower": 2,
   "cognitive defense": 14,
   "awareness": 2,
   "presence": 2,
@@ -23,8 +23,8 @@
     "Stealth": "+3"
   },
   "cognitive_skills": {
-    "Transformation": "+2",
-    "Transportation" : "+3"
+    "Transformation": "+4",
+    "Transportation" : "+4"
   },
   "spiritual_skills": {
     "Perception": "+4",
@@ -66,6 +66,10 @@
     "Transportation": {
       "Action Cost": "1",
       "Description": "Gasta 1 o más puntos de Investidura para observar el Reino Cognitivo correspondiente a tu ubicación."
+    },
+    "Living Soulcasting (3d6)": {
+      "Action Cost": "2",
+      "Description": "Gasta 1 Investidura y realiza un ataque de Transformación cuerpo a cuerpo contra la Defensa Espiritual de un organismo vivo, tirando daño espiritual. El objetivo muere si sus puntos de vida se reducen a 0."
     }
   },
   "Actions": {

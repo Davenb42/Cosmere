@@ -1,11 +1,11 @@
 {
   "name": "Laurin",
-  "health": 16,
+  "health": 21,
   "focus": 7,
   "investiture": 5,
-  "strength": 1,
+  "strength": 2,
   "speed": 4,
-  "physical defense": 15,
+  "physical defense": 16,
   "intelligence": 1,
   "willpower": 3,
   "cognitive defense": 14,
@@ -19,10 +19,10 @@
   "physical_skills": {
     "Light Weaponry": "+6",
     "Stealth": "+6",
-    "Tension": "+2"
+    "Tension": "+4"
   },
   "cognitive_skills": {
-    "Cohesion": "+4"
+    "Cohesion": "+5"
   },
   "spiritual_skills": {
     "Insight": "+2",
@@ -68,6 +68,10 @@
     "Tension (2.5 ft.)": {
       "Action Cost": "1",
       "Description": "Infuse 1 or more Investiture into a soft object within reach by touching it with a free hand. The infusion costs 1 Investiture per round, making the object completely rigid. Its size is limited by your Tension rank. You can roughly shape the material when activating the surge, but elaborate molding takes additional time."
+    },
+    "Tension Parry": {
+      "Action Cost": "Reaction",
+      "Description": "Before you or an ally is hit or grazed by an attack, spend Investiture to infuse the target’s clothing, increasing their Physical defense by 2 and potentially cause the attack to miss."
     }
   },
   "Actions": {

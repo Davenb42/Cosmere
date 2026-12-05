@@ -1,6 +1,6 @@
 {
   "name": "Eris",
-  "health": 17,
+  "health": 22,
   "focus": 5,
   "investiture": 4,
   "strength": 2,
@@ -10,24 +10,28 @@
   "willpower": 3,
   "cognitive defense": 15,
   "awareness": 2,
-  "presence": 1,
-  "spiritual defense": 13,
+  "presence": 2,
+  "spiritual defense": 14,
   "deflect": 1,
   "movement": "25 ft.",
   "senses": "10 ft. (Sight)",
   "recovery die": "1d8",
   "physical_skills": {
+    "Athletics": "+3",
     "Heavy Weaponry": "+3",
-    "Light Weaponry": "+3"
+    "Light Weaponry": "+3",
+    "Stealth": "+3"
   },
   "cognitive_skills": {
+    "Deduction": "+3",
     "Lore": "+3",
     "Medicine": "+4"
   },
   "spiritual_skills": {
-    "Leadership": "+2",
-    "Persuasion": "+2",
-    "Illumination": "+2",
+    "Leadership": "+3",
+    "Perception": "+3",
+    "Persuasion": "+3",
+    "Illumination": "+3",
     "Progression": "+3"
   },
   "Talents": {
@@ -70,6 +74,10 @@
     "Progression (1d4+3)": {
       "Action Cost": "2",
       "Description": "Toca con una mano libre a un ser vivo que no seas tú para utilizar la Progresión."
+    },
+    "Explosive Growth (2d4)": {
+      "Action Cost": "2",
+      "Description": "Spend 1 Investiture to explosively grow plants in an area. Make a Progression attack vs. Physical of each character of your choice, rolling impact or keen damage."
     }
   },
   "Actions": {
